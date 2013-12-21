@@ -1,5 +1,3 @@
-# Dependencies
-
 ## LXML
 
 ### Windows 
